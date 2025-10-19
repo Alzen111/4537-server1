@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab 5</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background: url('./bgyn.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+    </style>
+</head>
+
+<body class="flex items-center justify-center min-h-screen text-gray-100 font-[Poppins]">
+    <div class="max-w-6xl w-[95%] flex flex-col lg:flex-row gap-6">
+        <div class="flex-1 p-4 text-center">
+            <h1 class="text-2xl font-bold text-sky-300 mb-4">Insert Data</h1>
+            <button id="insertBtn"
+                class="px-6 py-2 rounded-lg bg-gradient-to-r from-sky-600 to-sky-800 text-gray-100 font-semibold shadow-lg hover:scale-105 transition-transform hover:shadow-lg">Insert
+                Patients</button>
+            <div id="insertResponse"
+                class="mt-4 border border-sky-700 rounded-lg p-4 text-left font-mono text-sm whitespace-pre-wrap break-words">
+            </div>
+        </div>
+
+        <div class="flex-1 p-4 text-center">
+            <h1 class="text-2xl font-bold text-sky-300 mb-4">Query</h1>
+            <textarea id="sqlQuery" placeholder="Sample Query:
+SELECT * FROM patient,
+INSERT INTO patient (name, dateOfBirth) VALUES ('Light Yagami', '2020-12-01')"
+                class="w-full bg-transparent text-white border border-sky-700 rounded-lg p-3 resize-none focus:outline-none focus:ring-2 focus:ring-sky-400 placeholder-gray-300"
+                rows="5"></textarea>
+            <button id="runQueryBtn"
+                class="mt-4 px-6 py-2 rounded-lg bg-gradient-to-r from-sky-800 to-sky-600 text-gray-100 font-semibold shadow-lg hover:scale-105 transition-transform hover:shadow-lg">
+                Submit</button>
+            <div id="queryResponse"
+                class="mt-4 border border-sky-700 rounded-lg p-4 text-left font-mono text-sm whitespace-pre-wrap break-words">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
